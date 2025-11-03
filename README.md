@@ -1,4 +1,4 @@
-# Nasa-prica-<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="sr">
 <head>
   <meta charset="UTF-8">
@@ -39,4 +39,5 @@
       "Sećaš se da si mi stalno slikao jastuk pored sebe koji nije imao jastučnicu i govorio da moraš da staviš tu jastučnicu za nekoga 💕",
       "Naglo je krenulo upoznavanje roditelja i sve se zbrzalo, ali nekako sam znala i osećala da sve to tako treba da bude.",
       "Prvo 'volim te' je, naravno, izašlo iz tvojih usana 😁",
-      "Kada si me pitao da li želim da živim kod tebe, unutrašnji glas je vrištao DAAA, ali sam staloženo odgovorila — pa videćemo
+      "Kada si me pitao da li želim da živim kod tebe, unutrašnji glas je vrištao DAAA, ali sam staloženo odgovorila — pa videćemo 😅",
+      "Imam u tebe ogromno poverenje, sigurnost
